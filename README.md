@@ -20,25 +20,25 @@ An AI agent that plans, writes, runs and tests your code, then opens your app an
 
 **Download:** [bdcoderai.onrender.com](https://bdcoderai.onrender.com) · **Built with:** JavaScript, Node.js, Electron
 
-### [BD Route](https://github.com/jhfarhanyt20-coder/Vibe-Route): one local gateway for all your AI providers
+### [BD Route](https://github.com/jhfarhanyt20-coder/BD-Route): one local gateway for all your AI providers
 Use **Claude Code with your OpenAI key**, or with OpenRouter, Gemini, Groq, DeepSeek, Mistral or a local Ollama / LM Studio model. One address on your PC speaks both the Anthropic and the OpenAI API, so Claude Code, Cline, Roo Code and Continue all work with any provider. Streaming and tool calls are translated both ways, keys stay on your PC, and the app updates itself.
 
-**Download:** [latest release](https://github.com/jhfarhanyt20-coder/Vibe-Route/releases/latest) · **Built with:** Node.js, Electron
+**Download:** [latest release](https://github.com/jhfarhanyt20-coder/BD-Route/releases/latest) · **Built with:** Node.js, Electron
 
-### [BD All-in-One Tools](https://github.com/jhfarhanyt20-coder/Vibe-stop-processing): PC tools for Windows
+### [BD All-in-One Tools](https://github.com/jhfarhanyt20-coder/BD-All-in-One-Tools): PC tools for Windows
 One click before you turn off your PC: closes every app, cleans temp files and browser cache, stops a PC that turns itself back on after shutdown, and adds one-click repair tools. Windows 10 / 11.
 
-**Download:** [latest release](https://github.com/jhfarhanyt20-coder/Vibe-stop-processing/releases/latest) · **Built with:** C#, .NET Framework
+**Download:** [latest release](https://github.com/jhfarhanyt20-coder/BD-All-in-One-Tools/releases/latest) · **Built with:** C#, .NET Framework
 
-### [BD Downloader](https://github.com/jhfarhanyt20-coder/VibeDownloader): download manager for Windows
+### [BD Downloader](https://github.com/jhfarhanyt20-coder/BD-Downloader): download manager for Windows
 Multi-connection downloads (up to 16 connections per file), pause and resume, a light/dark interface, optional Chrome/Edge integration, media downloads with yt-dlp, and verified updates.
 
-**Download:** [latest release](https://github.com/jhfarhanyt20-coder/VibeDownloader/releases/latest) · **Built with:** Python, CustomTkinter
+**Download:** [latest release](https://github.com/jhfarhanyt20-coder/BD-Downloader/releases/latest) · **Built with:** Python, CustomTkinter
 
-### [BD Downloader for Android](https://github.com/jhfarhanyt20-coder/VibeDownloader-Android): download manager for Android
+### [BD Downloader for Android](https://github.com/jhfarhanyt20-coder/BD-Downloader-Android): download manager for Android
 Fast downloads with pause and resume, share-to-download from any app, and the same dark design as the Windows app.
 
-**Download:** [latest release](https://github.com/jhfarhanyt20-coder/VibeDownloader-Android/releases/latest) · **Built with:** Kotlin, Jetpack Compose
+**Download:** [latest release](https://github.com/jhfarhanyt20-coder/BD-Downloader-Android/releases/latest) · **Built with:** Kotlin, Jetpack Compose
 
 *All my apps were renamed to the BD brand in November 2026 (formerly VibeCoder AI, Vibe Route, Vibe Stop Processing, VibeDownloader).*
 
